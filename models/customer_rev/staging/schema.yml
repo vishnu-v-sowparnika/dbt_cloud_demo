@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: customers
+    description: "Customer dimension table"
+    columns:
+      - name: territorykey
+        description: "Primary key for customers"
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_adv_work__adv_territories')
+              field: salesterritorykey
