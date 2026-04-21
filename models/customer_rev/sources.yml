@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: adv_work
+    tables:
+      - name: adv_calendar
+      - name: adv_customers
+      - name: adv_product_categories
+      - name: adv_product_subcategory
+      - name: adv_products
+      - name: adv_returns
+      - name: adv_sales
+      - name: adv_territories
